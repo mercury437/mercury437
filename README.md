@@ -1,4 +1,4 @@
-<h1 align="center">Привет, я Даня <span style="color:#7F5AF0">Your Name</span> 👋</h1>
+<h1 align="center">Привет,Я <span style="color:#7F5AF0">Даня</span> 👋</h1>
  
 <h3 align="center">
   Backend / Frontend Developer · Open Source Enthusiast · Coffee Driven ☕
