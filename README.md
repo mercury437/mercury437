@@ -67,11 +67,11 @@ class Developer:
 
 ### 🌙 MercuryAI
 
-**AI Assistant • Desktop Application**
+**PyCharm Plugin • AI Coding Assistant**
 
-- 🤖 Персональный AI-ассистент
-- 💻 Современное desktop-приложение
-- ⚙️ Активная разработка
+- 🤖 AI-агент, интегрированный непосредственно в PyCharm.
+- 💻 Помощник для работы с кодом прямо внутри IDE.
+- ⚙️ Активная разработка.
 
 ![Status](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-orange?style=for-the-badge)
 
