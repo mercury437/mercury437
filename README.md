@@ -1,99 +1,50 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080014,40:421080,100:9B45FF&height=230&section=header&text=mercury437&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descAlignY=60&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D0F12&height=180&section=header&text=MERCURY&fontSize=65&fontColor=D9DDE4&fontAlignY=45&desc=SOFTWARE%20DEVELOPER%20%E2%80%A2%20CODE%20%E2%80%A2%20INNOVATE%20%E2%80%A2%20BUILD&descSize=13&descAlignY=75" width="100%" />
 
-# 👋 Привет, я mercury437
-
-**Developer • Open Source Enthusiast • Python Lover**
-
-[![GitHub](https://img.shields.io/badge/GitHub-mercury437-181717?style=for-the-badge&logo=github)](https://github.com/mercury437)
-[![Telegram](https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/danyaxanax)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:caraus14775@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=900&color=C7CBD3&center=true&vCenter=true&width=500&lines=Building+MercuryAI;Code+%E2%80%A2+Innovate+%E2%80%A2+Build;Always+Learning+Something+New" />
 
 </div>
 
 ---
 
-## 👨‍💻 Обо мне
+## ◈ ABOUT
 
-```python
-class Developer:
-    def __init__(self):
-        self.username = "mercury437"
-        self.name = "Даня"
-        self.role = "Beginner Developer"
+I'm **Mercury** — a developer focused on building useful software, exploring modern technologies and turning ideas into real products.
 
-        self.languages = [
-            "Python",
-            "C#",
-            "JavaScript"
-        ]
+- **CURRENT FOCUS:** MercuryAI
+- **MINDSET:** Learn • Build • Improve
+- **STATUS:** Currently developing MercuryAI
 
-        self.tools = [
-            "PyCharm",
-            "Git",
-            "GitHub"
-        ]
-
-        self.interests = [
-            "Desktop Development",
-            "Game Development",
-            "Web Development"
-        ]
-
-    def current_goal(self):
-        return "Become a professional developer 🚀"
-```
-
-- 🎓 Учусь в IT-колледже
-- 🐍 Изучаю Python
-- 💻 Интересуюсь Backend и Frontend
-- 🚀 Разрабатываю собственные приложения
-- ⚡ Люблю создавать интересные проекты
-
----
-
-## 🛠️ Технологии и инструменты
+## ◈ TECH STACK
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cs,js,html,css,git,github,pycharm,vscode,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,kotlin,java,gradle,git,github,pycharm&theme=dark" />
 
 </div>
 
----
+## ◈ FEATURED PROJECT
 
-## 🎯 Мои цели
+### MercuryAI
 
-- [x] Начать изучать программирование
-- [x] Создавать собственные проекты
-- [ ] Улучшить знания Python
-- [ ] Освоить C# и JavaScript
-- [ ] Создать собственное большое приложение
-- [ ] Стать профессиональным разработчиком
+A personal AI assistant with a modern desktop interface.
 
----
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-C7CBD3?style=flat-square&labelColor=17191D" />
+<img src="https://img.shields.io/badge/TYPE-DESKTOP%20AI-C7CBD3?style=flat-square&labelColor=17191D" />
 
-## 📬 Контакты
+Currently building the interface, chat functionality and AI provider architecture.
+
+[Explore my repositories →](https://github.com/mercury437?tab=repositories)
+
+## ◈ GITHUB STATS
 
 <div align="center">
 
-<a href="https://github.com/mercury437">
-<img src="https://img.shields.io/badge/GitHub-mercury437-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mercury437&show_icons=true&hide_border=true&bg_color=0D0F12&title_color=D9DDE4&text_color=AEB4BE&icon_color=C7CBD3" />
 
-<br/><br/>
-
-<a href="https://t.me/danyaxanax">
-<img src="https://img.shields.io/badge/Telegram-@danyaxanax-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<a href="mailto:caraus14775@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-caraus14775%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mercury437&layout=compact&hide_border=true&bg_color=0D0F12&title_color=D9DDE4&text_color=AEB4BE" />
 
 </div>
 
@@ -101,12 +52,8 @@ class Developer:
 
 <div align="center">
 
-### 💜 Thanks for visiting my profile!
+**KEEP LEARNING. KEEP BUILDING.**
 
-**Dream • Develop • Improve**
-
-*«Мечтай. Развивайся. Создавай.»*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B45FF,50:421080,100:080014&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D0F12&height=3&section=footer" width="100%" />
 
 </div>
