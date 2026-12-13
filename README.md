@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=mercury437&fontSize=64&fontColor=E6F7FF&fontAlignY=38&animation=fadeIn&desc=developer%20%C2%B7%20tech%20enthusiast&descAlignY=60&descSize=16&descColor=00E5FF" width="100%"/>
 
 <a href="https://github.com/mercury437/MercuryAI">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=00E5FF&center=true&vCenter=true&width=520&height=40&lines=Привет%2C+я+Даня+%F0%9F%91%8B;Строю+MercuryAI+для+PyCharm;Python+%C2%B7+C%23+%C2%B7+JavaScript;Мечтай.+Развивайся.+Создавай." alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=00E5FF&center=true&vCenter=true&width=520&height=40&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C+%D1%8F+%D0%94%D0%B0%D0%BD%D1%8F+%F0%9F%91%8B;%D0%A1%D1%82%D1%80%D0%BE%D1%8E+MercuryAI+%D0%B4%D0%BB%D1%8F+PyCharm;Python+%C2%B7+C%23+%C2%B7+JavaScript;%D0%9C%D0%B5%D1%87%D1%82%D0%B0%D0%B9.+%D0%A0%D0%B0%D0%B7%D0%B2%D0%B8%D0%B2%D0%B0%D0%B9%D1%81%D1%8F.+%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%B2%D0%B0%D0%B9." alt="typing" />
 </a>
 
 <br/>
@@ -18,24 +18,16 @@
 
 ## ◾ Обо мне
 
-```python
-class Developer:
-    username = "mercury437"
-    name = "Даня"
-    role = "Beginner Developer"
+Привет, я **Даня**. Учусь в IT-колледже, пишу на Python и делаю собственные приложения. Сейчас строю **MercuryAI** — AI-ассистента для PyCharm.
 
-    languages = ["Python", "C#", "JavaScript"]
-    tools = ["PyCharm", "Git", "GitHub"]
-    interests = ["Desktop", "Game Dev", "Web"]
-
-    def current_goal(self):
-        return "Become a professional developer 🚀"
-```
-
-- 🎓 Учусь в IT-колледже
-- 🐍 Углубляюсь в Python
-- 💻 Интересуюсь Backend и Frontend
-- 🚀 Делаю собственные приложения
+| Направление | Коротко |
+|:--|:--|
+| 🎓 **Учёба** | IT-колледж |
+| 🐍 **Основной язык** | Python |
+| 🔭 **Осваиваю** | C#, JavaScript |
+| 🛠️ **Инструменты** | PyCharm · Git · GitHub |
+| 🎯 **Интересы** | Backend · Frontend · Desktop · Game Dev |
+| 🚀 **Цель** | Стать профессиональным разработчиком |
 
 <br/>
 
