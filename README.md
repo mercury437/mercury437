@@ -1,59 +1,45 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080014,40:421080,100:9B45FF&height=230&section=header&text=mercury437&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descAlignY=60&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=mercury437&fontSize=64&fontColor=E6F7FF&fontAlignY=38&animation=fadeIn&desc=developer%20%C2%B7%20tech%20enthusiast&descAlignY=60&descSize=16&descColor=00E5FF" width="100%"/>
 
-# 👋 Привет, я mercury437
+<a href="https://github.com/mercury437/MercuryAI">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=00E5FF&center=true&vCenter=true&width=520&height=40&lines=Привет%2C+я+Даня+%F0%9F%91%8B;Строю+MercuryAI+для+PyCharm;Python+%C2%B7+C%23+%C2%B7+JavaScript;Мечтай.+Развивайся.+Создавай." alt="typing" />
+</a>
 
-**Developer • Open Source Enthusiast • Python Lover**
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-mercury437-181717?style=for-the-badge&logo=github)](https://github.com/mercury437)
-[![Telegram](https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/danyaxanax)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:caraus14775@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-@danyaxanax-0D1117?style=flat-square&logo=telegram&logoColor=00E5FF&labelColor=0D1117&color=203A43)](https://t.me/danyaxanax)
+[![Email](https://img.shields.io/badge/Email-caraus14775@gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=00E5FF&labelColor=0D1117&color=203A43)](mailto:caraus14775@gmail.com)
+[![MercuryAI](https://img.shields.io/badge/Project-MercuryAI-0D1117?style=flat-square&logo=jetbrains&logoColor=00E5FF&labelColor=0D1117&color=203A43)](https://github.com/mercury437/MercuryAI)
 
 </div>
 
----
+<br/>
 
-## 👨‍💻 Обо мне
+## ◾ Обо мне
 
 ```python
 class Developer:
-    def __init__(self):
-        self.username = "mercury437"
-        self.name = "Даня"
-        self.role = "Beginner Developer"
+    username = "mercury437"
+    name = "Даня"
+    role = "Beginner Developer"
 
-        self.languages = [
-            "Python",
-            "C#",
-            "JavaScript"
-        ]
-
-        self.tools = [
-            "PyCharm",
-            "Git",
-            "GitHub"
-        ]
-
-        self.interests = [
-            "Desktop Development",
-            "Game Development",
-            "Web Development"
-        ]
+    languages = ["Python", "C#", "JavaScript"]
+    tools = ["PyCharm", "Git", "GitHub"]
+    interests = ["Desktop", "Game Dev", "Web"]
 
     def current_goal(self):
         return "Become a professional developer 🚀"
 ```
 
 - 🎓 Учусь в IT-колледже
-- 🐍 Изучаю Python
+- 🐍 Углубляюсь в Python
 - 💻 Интересуюсь Backend и Frontend
-- 🚀 Разрабатываю собственные приложения
-- ⚡ Люблю создавать интересные проекты
+- 🚀 Делаю собственные приложения
 
----
+<br/>
 
-## 🛠️ Технологии и инструменты
+## ◾ Стек
 
 <div align="center">
 
@@ -61,23 +47,40 @@ class Developer:
 
 </div>
 
----
+<br/>
 
-## 🚀 Мои проекты
+## ◾ Проект
 
-### 🌙 MercuryAI
+<table>
+<tr>
+<td>
 
-**PyCharm Plugin • AI Coding Assistant**
+### 🌙 [MercuryAI](https://github.com/mercury437/MercuryAI)
+**AI-ассистент для программирования · плагин для PyCharm**
 
-- 🤖 AI-агент, интегрированный непосредственно в PyCharm.
-- 💻 Помощник для работы с кодом прямо внутри IDE.
-- ⚙️ Активная разработка.
+AI-агент, встроенный прямо в IDE: помогает работать с кодом, не выходя из редактора.
 
-![Status](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-orange?style=for-the-badge)
+![Status](https://img.shields.io/badge/status-in%20development-00E5FF?style=flat-square&labelColor=0D1117)
+![Platform](https://img.shields.io/badge/platform-PyCharm-203A43?style=flat-square&logo=pycharm&logoColor=white&labelColor=0D1117)
 
----
+</td>
+</tr>
+</table>
 
-## 🎯 Мои цели
+<br/>
+
+## ◾ Активность
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mercury437&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mercury437&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9" />
+
+</div>
+
+<br/>
+
+## ◾ Цели
 
 - [x] Начать изучать программирование
 - [x] Создавать собственные проекты
@@ -86,40 +89,12 @@ class Developer:
 - [ ] Создать собственное большое приложение
 - [ ] Стать профессиональным разработчиком
 
----
-
-## 📬 Контакты
+<br/>
 
 <div align="center">
-
-<a href="https://github.com/mercury437">
-<img src="https://img.shields.io/badge/GitHub-mercury437-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<a href="https://t.me/danyaxanax">
-<img src="https://img.shields.io/badge/Telegram-@danyaxanax-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<a href="mailto:caraus14775@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-caraus14775%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 💜 Thanks for visiting my profile!
-
-**Dream • Develop • Improve**
 
 *«Мечтай. Развивайся. Создавай.»*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B45FF,50:421080,100:080014&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=110&section=footer" width="100%"/>
 
 </div>
