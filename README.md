@@ -1,92 +1,183 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=mercury437&fontSize=64&fontColor=E6F7FF&fontAlignY=38&animation=fadeIn&desc=developer%20%C2%B7%20tech%20enthusiast&descAlignY=60&descSize=16&descColor=00E5FF" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0F2027,70:203A43,100:0891B2&height=240&section=header&text=mercury437&fontSize=70&fontColor=E6F7FF&fontAlignY=38&animation=fadeIn&desc=DEVELOPER%20%2F%20CREATOR%20%2F%20TECH%20ENTHUSIAST&descAlignY=59&descSize=13&descColor=67E8F9"/>
 
-<a href="https://github.com/mercury437/MercuryAI">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=00E5FF&center=true&vCenter=true&width=520&height=40&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C+%D1%8F+%D0%94%D0%B0%D0%BD%D1%8F+%F0%9F%91%8B;%D0%A1%D1%82%D1%80%D0%BE%D1%8E+MercuryAI+%D0%B4%D0%BB%D1%8F+PyCharm;Python+%C2%B7+C%23+%C2%B7+JavaScript;%D0%9C%D0%B5%D1%87%D1%82%D0%B0%D0%B9.+%D0%A0%D0%B0%D0%B7%D0%B2%D0%B8%D0%B2%D0%B0%D0%B9%D1%81%D1%8F.+%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%B2%D0%B0%D0%B9." alt="typing" />
+<a href="https://github.com/mercury437">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&height=50&lines=Hey%2C+I'm+Danya+%F0%9F%91%8B;Python+Developer;Building+MercuryAI;Turning+ideas+into+code;Dream.+Develop.+Create." alt="Typing SVG"/>
 </a>
 
 <br/>
 
-[![Telegram](https://img.shields.io/badge/Telegram-@danyaxanax-0D1117?style=flat-square&logo=telegram&logoColor=00E5FF&labelColor=0D1117&color=203A43)](https://t.me/danyaxanax)
-[![Email](https://img.shields.io/badge/Email-caraus14775@gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=00E5FF&labelColor=0D1117&color=203A43)](mailto:caraus14775@gmail.com)
-[![MercuryAI](https://img.shields.io/badge/Project-MercuryAI-0D1117?style=flat-square&logo=jetbrains&logoColor=00E5FF&labelColor=0D1117&color=203A43)](https://github.com/mercury437/MercuryAI)
+<a href="https://t.me/danyaxanax">
+  <img src="https://img.shields.io/badge/Telegram-101820?style=for-the-badge&logo=telegram&logoColor=22D3EE"/>
+</a>
+<a href="mailto:caraus14775@gmail.com">
+  <img src="https://img.shields.io/badge/Email-101820?style=for-the-badge&logo=gmail&logoColor=22D3EE"/>
+</a>
+<a href="https://github.com/mercury437/MercuryAI">
+  <img src="https://img.shields.io/badge/MercuryAI-101820?style=for-the-badge&logo=jetbrains&logoColor=22D3EE"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=mercury437&label=PROFILE+VIEWS&color=0891B2&style=flat-square"/>
 
 </div>
 
-<br/>
+---
 
-## ◾ Обо мне
+## `01` — About me
 
-Привет, я **Даня**. Учусь в IT-колледже, пишу на Python и делаю собственные приложения. Сейчас строю **MercuryAI** — AI-ассистента для PyCharm.
+Привет! Я **Даня** — начинающий разработчик, студент IT-колледжа и создатель MercuryAI.
 
-| Направление | Коротко |
-|:--|:--|
-| 🎓 **Учёба** | IT-колледж |
-| 🐍 **Основной язык** | Python |
-| 🔭 **Осваиваю** | C#, JavaScript |
-| 🛠️ **Инструменты** | PyCharm · Git · GitHub |
-| 🎯 **Интересы** | Backend · Frontend · Desktop · Game Dev |
-| 🚀 **Цель** | Стать профессиональным разработчиком |
-
-<br/>
-
-## ◾ Стек
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,cs,js,html,css,git,github,pycharm,vscode,linux&theme=dark" />
-
-</div>
-
-<br/>
-
-## ◾ Проект
+Увлекаюсь программированием, искусственным интеллектом и созданием собственных приложений. Постоянно изучаю новые технологии и стараюсь превращать свои идеи в реальные проекты.
 
 <table>
 <tr>
-<td>
+<td width="50%" valign="top">
 
-### 🌙 [MercuryAI](https://github.com/mercury437/MercuryAI)
-**AI-ассистент для программирования · плагин для PyCharm**
+### ◈ Background
 
-AI-агент, встроенный прямо в IDE: помогает работать с кодом, не выходя из редактора.
+- 🎓 Студент IT-колледжа
+- 🐍 Основной язык — Python
+- 📚 Изучаю C# и JavaScript
+- 🌙 Разрабатываю MercuryAI
+- 🚀 Стремлюсь стать профессиональным разработчиком
 
-![Status](https://img.shields.io/badge/status-in%20development-00E5FF?style=flat-square&labelColor=0D1117)
-![Platform](https://img.shields.io/badge/platform-PyCharm-203A43?style=flat-square&logo=pycharm&logoColor=white&labelColor=0D1117)
+</td>
+<td width="50%" valign="top">
+
+### ◈ Interests
+
+- Artificial Intelligence
+- Backend Development
+- Frontend Development
+- Desktop Applications
+- Game Development
 
 </td>
 </tr>
 </table>
 
-<br/>
+> Для меня программирование — это возможность создавать то, чего раньше не существовало.
 
-## ◾ Активность
+---
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mercury437&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mercury437&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9" />
-
-</div>
-
-<br/>
-
-## ◾ Цели
-
-- [x] Начать изучать программирование
-- [x] Создавать собственные проекты
-- [ ] Улучшить знания Python
-- [ ] Освоить C# и JavaScript
-- [ ] Создать собственное большое приложение
-- [ ] Стать профессиональным разработчиком
-
-<br/>
+## `02` — Tech stack
 
 <div align="center">
 
-*«Мечтай. Развивайся. Создавай.»*
+**Languages**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=110&section=footer" width="100%"/>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python,cs,js,html,css&theme=dark"/>
+
+<br/><br/>
+
+**Tools & Environment**
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=pycharm,vscode,git,github,linux&theme=dark"/>
 
 </div>
+
+---
+
+## `03` — Featured project
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:164E63,100:0D1117&height=110&text=MercuryAI&fontSize=42&fontColor=E6F7FF&desc=AI%20Coding%20Assistant&descSize=13&descAlignY=80"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-22D3EE?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/IDE-PyCharm-164E63?style=flat-square&logo=pycharm&logoColor=white&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/FOCUS-Artificial_Intelligence-164E63?style=flat-square&labelColor=0D1117"/>
+
+</div>
+
+### 🌙 MercuryAI
+
+**Твой AI-ассистент прямо внутри IDE.**
+
+MercuryAI — разрабатываемый AI-ассистент для PyCharm, цель которого — сделать процесс программирования удобнее и эффективнее.
+
+**Основная концепция:**
+
+- AI-помощник внутри среды разработки.
+- Помощь в работе с программным кодом.
+- Минимум переключений между приложениями.
+- Удобное взаимодействие с искусственным интеллектом.
+
+<div align="center">
+
+<a href="https://github.com/mercury437/MercuryAI">
+  <img src="https://img.shields.io/badge/EXPLORE_PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+## `04` — GitHub analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mercury437&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&ring_color=22D3EE&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mercury437&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=mercury437&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=67E8F9&currStreakNum=E6F7FF&sideNums=E6F7FF&dates=64748B"/>
+
+</div>
+
+### Contribution graph
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mercury437&bg_color=0D1117&color=67E8F9&line=22D3EE&point=E6F7FF&area=true&area_color=164E63&hide_border=true&custom_title=Development%20Activity"/>
+
+</div>
+
+---
+
+## `05` — Developer roadmap
+
+| Status | Milestone |
+|:---:|:---|
+| 🟢 | Начать изучать программирование |
+| 🟢 | Создавать собственные проекты |
+| 🔵 | Углубить знания Python |
+| 🔵 | Разрабатывать MercuryAI |
+| 🔵 | Освоить C# и JavaScript |
+| ⚪ | Выпустить большое приложение |
+| ⚪ | Стать профессиональным разработчиком |
+
+<div align="center">
+
+<sub>🟢 Completed · 🔵 In progress · ⚪ Planned</sub>
+
+</div>
+
+---
+
+<div align="center">
+
+### DREAM. DEVELOP. CREATE.
+
+*Мечтай. Развивайся. Создавай.*
+
+<br/>
+
+<img src="https://img.shields.io/badge/BUILT_WITH-PASSION-0D1117?style=flat-square&logo=github&logoColor=22D3EE"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:203A43,100:020617&height=130&section=footer"/>
+
+</div>
+
